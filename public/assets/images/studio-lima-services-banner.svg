@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 820" role="img" aria-labelledby="title desc">
+  <title id="title">Banner Studio Lima Hair</title>
+  <desc id="desc">Poster discreto do Studio Lima Hair para apoio visual na landing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1311"/>
+      <stop offset="100%" stop-color="#0b0908"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="8%" y1="0%" x2="92%" y2="100%">
+      <stop offset="0%" stop-color="#ffd2be"/>
+      <stop offset="44%" stop-color="#e4a98f"/>
+      <stop offset="100%" stop-color="#c1765d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="820" rx="36" fill="url(#bg)"/>
+  <rect x="24" y="24" width="432" height="772" rx="26" fill="none" stroke="url(#metal)" stroke-width="3" opacity="0.82"/>
+
+  <text x="92" y="150" fill="url(#metal)" font-size="128" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" letter-spacing="-6">SL</text>
+  <text x="230" y="180" fill="url(#metal)" font-size="34" font-family="Georgia, 'Times New Roman', serif" letter-spacing="6">STUDIO</text>
+  <text x="64" y="274" fill="url(#metal)" font-size="74" font-family="Georgia, 'Times New Roman', serif" font-weight="700" letter-spacing="2">LIMA HAIR</text>
+  <text x="92" y="332" fill="url(#metal)" font-size="28" font-family="Georgia, 'Times New Roman', serif" font-style="italic">Beleza, estilo e transformacao</text>
+
+  <path d="M78 402h324" fill="none" stroke="url(#metal)" stroke-width="2.5" opacity="0.68"/>
+  <text x="112" y="462" fill="url(#metal)" font-size="28" font-family="Georgia, 'Times New Roman', serif">Coloracao e Mechas</text>
+  <text x="112" y="518" fill="url(#metal)" font-size="28" font-family="Georgia, 'Times New Roman', serif">Corte Feminino</text>
+  <text x="112" y="574" fill="url(#metal)" font-size="28" font-family="Georgia, 'Times New Roman', serif">Tratamentos Capilares</text>
+
+  <circle cx="82" cy="452" r="8" fill="url(#metal)"/>
+  <circle cx="82" cy="508" r="8" fill="url(#metal)"/>
+  <circle cx="82" cy="564" r="8" fill="url(#metal)"/>
+
+  <path d="M78 654h324" fill="none" stroke="url(#metal)" stroke-width="2.5" opacity="0.68"/>
+  <text x="120" y="720" fill="url(#metal)" font-size="30" font-family="Georgia, 'Times New Roman', serif">Narandiba - SP</text>
+</svg>

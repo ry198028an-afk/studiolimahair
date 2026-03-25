@@ -1,0 +1,23 @@
+<svg width="800" height="860" viewBox="0 0 800 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="860" rx="56" fill="url(#paint0_linear_1_6)"/>
+  <circle cx="198" cy="676" r="154" fill="url(#paint1_radial_1_6)"/>
+  <path d="M244 700C414 559 528 397 568 258C589 187 566 136 511 116" stroke="url(#paint2_linear_1_6)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M222 638C350 544 433 433 474 307C501 224 486 167 434 142" stroke="#F7E1B3" stroke-opacity="0.82" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M500 170C534 230 538 305 510 394C482 483 422 575 330 665" stroke="#D7B36B" stroke-opacity="0.68" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M315 232C348 250 378 278 404 315C431 352 447 393 452 438" stroke="#F7E1B3" stroke-opacity="0.54" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <path d="M602 138C644 194 654 270 631 366" stroke="#F7E1B3" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear_1_6" x1="110" y1="76" x2="676" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15100C"/>
+      <stop offset="1" stop-color="#0B0907"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial_1_6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(198 676) rotate(90) scale(154)">
+      <stop stop-color="#D7B36B"/>
+      <stop offset="1" stop-color="#D7B36B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint2_linear_1_6" x1="244" y1="116" x2="578" y2="715" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6DFB2"/>
+      <stop offset="1" stop-color="#B98735"/>
+    </linearGradient>
+  </defs>
+</svg>

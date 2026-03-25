@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Studio Lima Hair</title>
+  <desc id="desc">Monograma discreto do Studio Lima Hair para uso em tamanhos pequenos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1210"/>
+      <stop offset="100%" stop-color="#0b0908"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#f3c7b1"/>
+      <stop offset="48%" stop-color="#dd9d83"/>
+      <stop offset="100%" stop-color="#bc725b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="320" rx="40" fill="url(#bg)"/>
+  <rect x="26" y="26" width="268" height="268" rx="32" fill="none" stroke="url(#metal)" stroke-width="3.5" opacity="0.9"/>
+  <path d="M50 84c16-22 38-34 66-36" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M270 84c-16-22-38-34-66-36" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M50 236c16 22 38 34 66 36" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M270 236c-16 22-38 34-66 36" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+
+  <text x="78" y="158" fill="url(#metal)" font-size="126" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" letter-spacing="-6">SL</text>
+  <text x="96" y="210" fill="url(#metal)" font-size="24" font-family="Georgia, 'Times New Roman', serif" letter-spacing="8">STUDIO</text>
+  <path d="M88 224h144" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+</svg>

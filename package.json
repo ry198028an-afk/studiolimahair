@@ -1,0 +1,14 @@
+{
+  "name": "studio-lima-hair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page premium + CRM do Studio Lima Hair",
+  "scripts": {
+    "start": "start.cmd",
+    "dev": "start.cmd",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

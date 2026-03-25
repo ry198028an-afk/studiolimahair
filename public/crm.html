@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRM | Studio Lima Hair</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/crm.css" />
+    <script type="module" src="/assets/js/crm.js" defer></script>
+  </head>
+  <body class="crm-body">
+    <div class="crm-shell">
+      <aside class="crm-sidebar">
+        <a class="brand brand--sidebar" href="/">
+          <span class="brand__mark">SL</span>
+          <span class="brand__text">
+            <strong>Studio Lima Hair</strong>
+            <small>CRM premium</small>
+          </span>
+        </a>
+
+        <div class="sidebar-panel">
+          <span class="eyebrow">Painel interno</span>
+          <h1>Clientes, agenda, leads e fidelidade em um unico fluxo.</h1>
+          <p>
+            O CRM foi desenhado para transformar o atendimento em operacao comercial elegante: cadastro rico,
+            historico, disponibilidade inteligente, fidelizacao e acompanhamento das oportunidades da landing.
+          </p>
+        </div>
+
+        <div class="sidebar-panel sidebar-panel--soft">
+          <h2>O que este painel entrega</h2>
+          <ul class="sidebar-list">
+            <li>Cadastro completo com preferencias de visual</li>
+            <li>Agenda com horarios livres por servico</li>
+            <li>Historico, notas e progresso de fidelidade</li>
+            <li>Leads captados automaticamente pelo site</li>
+          </ul>
+        </div>
+
+        <footer class="sidebar-footer">
+          <p>© <span data-current-year></span> Studio Lima Hair</p>
+        </footer>
+      </aside>
+
+      <main class="crm-main">
+        <section class="auth-card panel" id="auth-card">
+          <div class="panel__header">
+            <span class="eyebrow">Acesso seguro</span>
+            <h2>Entrar no CRM</h2>
+            <p>Use as credenciais definidas nas variaveis `ADMIN_USERNAME` e `ADMIN_PASSWORD`.</p>
+          </div>
+
+          <form id="login-form" class="form-grid">
+            <label>
+              Usuario
+              <input type="text" name="username" placeholder="girlene" autocomplete="username" required />
+            </label>
+
+            <label>
+              Senha
+              <input type="password" name="password" placeholder="Sua senha segura" autocomplete="current-password" required />
+            </label>
+
+            <button class="button button--primary button--full" type="submit">Entrar com seguranca</button>
+          </form>
+        </section>
+
+        <section id="crm-dashboard" hidden>
+          <header class="dashboard-header panel">
+            <div>
+              <span class="eyebrow">Dashboard premium</span>
+              <h2>Controle comercial, operacional e de fidelizacao</h2>
+              <p id="crm-meta">Studio Lima Hair</p>
+            </div>
+            <div class="dashboard-header__actions">
+              <div class="identity-chip">
+                <strong id="crm-user">Girlene</strong>
+                <span>Administracao</span>
+              </div>
+              <button class="button button--secondary" id="logout-button" type="button">Sair</button>
+            </div>
+          </header>
+
+          <section class="stats-grid">
+            <article class="stat-card panel">
+              <span>Clientes</span>
+              <strong id="stat-clients">0</strong>
+            </article>
+            <article class="stat-card panel">
+              <span>Leads ativos</span>
+              <strong id="stat-leads">0</strong>
+            </article>
+            <article class="stat-card panel">
+              <span>Agenda de hoje</span>
+              <strong id="stat-today">0</strong>
+            </article>
+            <article class="stat-card panel">
+              <span>Concluidos no mes</span>
+              <strong id="stat-completed">0</strong>
+            </article>
+            <article class="stat-card panel">
+              <span>Membros fidelidade</span>
+              <strong id="stat-loyalty">0</strong>
+            </article>
+          </section>
+
+          <section class="layout-grid">
+            <article class="panel">
+              <div class="panel__header">
+                <span class="eyebrow">Novo cliente</span>
+                <h3>Cadastro avançado</h3>
+              </div>
+
+              <form id="client-form" class="form-grid">
+                <label>
+                  Nome
+                  <input type="text" name="name" autocomplete="name" required />
+                </label>
+                <label>
+                  WhatsApp
+                  <input type="tel" name="phone" inputmode="tel" autocomplete="tel" required />
+                </label>
+                <label>
+                  E-mail
+                  <input type="email" name="email" autocomplete="email" />
+                </label>
+                <label>
+                  Perfil / servico principal
+                  <input type="text" name="profile" placeholder="Ex.: loiro iluminado" />
+                </label>
+                <label>
+                  Tipo de cabelo
+                  <select name="hairType">
+                    <option value="">Selecione</option>
+                    <option value="liso">Liso</option>
+                    <option value="ondulado">Ondulado</option>
+                    <option value="cacheado">Cacheado</option>
+                    <option value="fragilizado">Fragilizado</option>
+                  </select>
+                </label>
+                <label>
+                  Corte preferido
+                  <input type="text" name="preferredCut" placeholder="Ex.: long bob" />
+                </label>
+                <label>
+                  Cor preferida
+                  <input type="text" name="preferredColor" placeholder="Ex.: morena iluminada" />
+                </label>
+                <label>
+                  Status
+                  <select name="clientStatus">
+                    <option value="ativo">Ativo</option>
+                    <option value="vip">VIP</option>
+                    <option value="lead">Lead</option>
+                  </select>
+                </label>
+                <label>
+                  Meta de fidelidade
+                  <select name="loyaltyGoal">
+                    <option value="5">5 atendimentos</option>
+                    <option value="6">6 atendimentos</option>
+                    <option value="8">8 atendimentos</option>
+                  </select>
+                </label>
+                <label class="field-span">
+                  Preferencias
+                  <textarea name="preferences" rows="3"></textarea>
+                </label>
+                <label class="field-span">
+                  Observacoes iniciais
+                  <textarea name="notes" rows="3"></textarea>
+                </label>
+                <button class="button button--primary button--full" type="submit">Salvar cliente</button>
+              </form>
+            </article>
+
+            <article class="panel">
+              <div class="panel__header">
+                <span class="eyebrow">Agenda inteligente</span>
+                <h3>Novo atendimento</h3>
+              </div>
+
+              <form id="appointment-form" class="form-grid">
+                <label>
+                  Cliente
+                  <select id="appointment-client" name="clientId" required></select>
+                </label>
+                <label>
+                  Servico
+                  <select id="appointment-service" name="serviceName" required>
+                    <option value="">Selecione</option>
+                  </select>
+                </label>
+                <label>
+                  Data
+                  <input id="appointment-date" type="date" name="appointmentDate" required />
+                </label>
+                <label>
+                  Horario
+                  <input id="appointment-time" type="time" name="appointmentTime" required />
+                </label>
+                <label>
+                  Duracao
+                  <input id="appointment-duration" type="number" name="durationMinutes" min="30" max="360" step="30" value="90" required />
+                </label>
+                <label>
+                  Valor
+                  <input id="appointment-price" type="number" name="price" min="0" step="10" value="0" />
+                </label>
+                <label>
+                  Status
+                  <select name="status">
+                    <option value="agendado">Agendado</option>
+                    <option value="concluido">Concluido</option>
+                    <option value="cancelado">Cancelado</option>
+                  </select>
+                </label>
+                <label class="field-span">
+                  Observacoes
+                  <textarea name="notes" rows="3"></textarea>
+                </label>
+
+                <div class="field-span availability-panel">
+                  <div class="availability-panel__header">
+                    <strong>Horarios disponiveis</strong>
+                    <span id="crm-availability-status">Escolha servico e data para consultar a agenda.</span>
+                  </div>
+                  <div id="crm-availability-slots" class="slot-grid slot-grid--crm"></div>
+                </div>
+
+                <button class="button button--primary button--full" type="submit">Registrar atendimento</button>
+              </form>
+            </article>
+          </section>
+
+          <section class="layout-grid layout-grid--wide">
+            <article class="panel">
+              <div class="panel__header panel__header--inline">
+                <div>
+                  <span class="eyebrow">Clientes</span>
+                  <h3>Base de relacionamento</h3>
+                </div>
+                <input id="client-search" type="search" placeholder="Buscar por nome, perfil, cor ou telefone" />
+              </div>
+              <div id="client-list" class="entity-grid"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel__header panel__header--inline">
+                <div>
+                  <span class="eyebrow">Agenda ativa</span>
+                  <h3>Proximos atendimentos</h3>
+                </div>
+                <select id="appointment-filter">
+                  <option value="todos">Todos</option>
+                  <option value="agendado">Agendados</option>
+                  <option value="concluido">Concluidos</option>
+                  <option value="cancelado">Cancelados</option>
+                </select>
+              </div>
+              <div id="next-appointments" class="mini-card-grid"></div>
+              <div id="appointment-list" class="timeline"></div>
+            </article>
+          </section>
+
+          <section class="layout-grid">
+            <article class="panel">
+              <div class="panel__header">
+                <span class="eyebrow">Historico e fidelidade</span>
+                <h3>Visao detalhada do cliente</h3>
+              </div>
+
+              <label class="field-inline">
+                Cliente selecionado
+                <select id="history-client"></select>
+              </label>
+
+              <div id="history-client-card" class="history-client-card"></div>
+
+              <form id="note-form" class="form-grid form-grid--compact">
+                <label class="field-span">
+                  Nova observacao interna
+                  <textarea name="content" rows="3" placeholder="Ex.: Cliente prefere acabamento natural e visitas de manutencao a cada 30 dias."></textarea>
+                </label>
+                <button class="button button--secondary" type="submit">Salvar observacao</button>
+              </form>
+
+              <div id="history-list" class="history-grid"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel__header">
+                <span class="eyebrow">Leads e fidelidade</span>
+                <h3>Oportunidades mais quentes</h3>
+              </div>
+              <div id="lead-list" class="lead-stack"></div>
+              <div class="divider"></div>
+              <div class="panel__header panel__header--compact">
+                <span class="eyebrow">Programa de fidelidade</span>
+                <h3>Clientes mais proximas do beneficio</h3>
+              </div>
+              <div id="loyalty-highlights" class="lead-stack"></div>
+            </article>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast-container" data-toast-container aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
